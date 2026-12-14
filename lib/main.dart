@@ -194,7 +194,7 @@ class HomeScreen extends StatelessWidget {
 
 // API Service for Bhagwat Gita
 class BhagwatGitaAPI {
-  static const String baseUrl = 'https://bhagavadgitaapi.in/slok';
+  static const String baseUrl = 'https://vedicscriptures.github.io/bhagavad-gita';
 
   // Get random verse
   static Future<Map<String, dynamic>> getRandomVerse() async {
@@ -204,7 +204,7 @@ class BhagwatGitaAPI {
       final verse = random.nextInt(40) + 1; // Approximate verses per chapter
 
       final response = await http.get(
-        Uri.parse('$baseUrl/$chapter/$verse'),
+        Uri.parse('$baseUrl/$chapter/$verse/'),
         headers: {'Accept': 'application/json'},
       );
 
@@ -223,7 +223,7 @@ class BhagwatGitaAPI {
   static Future<Map<String, dynamic>> getVerse(int chapter, int verse) async {
     try {
       final response = await http.get(
-        Uri.parse('$baseUrl/$chapter/$verse'),
+        Uri.parse('$baseUrl/$chapter/$verse/'),
         headers: {'Accept': 'application/json'},
       );
 
