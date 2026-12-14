@@ -7505,7 +7505,7 @@ m=n.oG(18)+1
 l=n.oG(40)+1
 j=t.N
 s=7
-return A.W(A.aS6(A.hT("https://bhagavadgitaapi.in/slok/"+A.k(m)+"/"+A.k(l)),A.q(["Accept","application/json"],j,j)),$async$I0)
+return A.W(A.aS6(A.hT("https://vedicscriptures.github.io/bhagavad-gita/"+A.k(m)+"/"+A.k(l)+"/"),A.q(["Accept","application/json"],j,j)),$async$I0)
 case 7:k=b
 if(k.b===200){j=k
 j=B.dy.fc(A.aRQ(A.aPz(j.e)).fc(j.w))

@@ -40,6 +40,9 @@ English Translation
 
 Hindi Meaning
 
+The app fetches verses from `https://vedicscriptures.github.io/bhagavad-gita/{chapter}/{verse}/`.
+See the [Bhagavad Gita API migration guide](https://vedicscriptures.github.io/docs/bhagavad-gita/#migration) for the legacy-to-current route mappings.
+
 Users can ask questions like:
 
 What is Dharma?
